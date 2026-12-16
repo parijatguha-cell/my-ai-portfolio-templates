@@ -1,0 +1,6 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+groq>=0.11
+python-dotenv>=1.0
+jinja2>=3.1
