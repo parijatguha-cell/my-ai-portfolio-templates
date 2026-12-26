@@ -81,10 +81,12 @@ Edge cases covered: **a vehicle with no service history** (T12) and **an odomete
 
 | Prompt | Runs | Schedule accepted from AI (no fallback) | Ids matched | Notes |
 |--------|------|------------------------------------------|-------------|-------|
-| v1 | _fill in_ | _fill in_ | _fill in_ | |
-| v2 | _fill in_ | _fill in_ | _fill in_ | |
+| v1 | 1 | 1 of 1 | 17 of 17 | No fallback used |
+| v2 | 1 | 1 of 1 | 17 of 17 | No fallback used |
 
-**Honest result:** _write here whether v2 helped, made no difference, or made things worse._
+Tested in the live app on 26 Dec 2026 with `openai/gpt-oss-120b`, as-of date 2026-12-26, max 6 vehicles per day, bundled sample data.
+
+**Honest result:** Both versions passed the id check, so v2 showed no measurable improvement in this test. The visible rows had the same vehicles and days, with only small wording differences in the reasons. One run per version is too few to draw a firm conclusion.
 
 ## 7. Responsible AI checks
 
