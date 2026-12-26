@@ -1,7 +1,9 @@
 # Generative AI Portfolio
 
 **Name:** Parijat Guha
+
 **Registration Number:** 44110566
+
 **Course:** T.I.M.E. Generative AI
 
 ## Skills learned
@@ -12,7 +14,9 @@
 - Data checks with pandas
 - Deploying on Streamlit Community Cloud
 
-## Mini-project
-**AI-39: Vehicle Fleet Maintenance Advisor**
-- [Project folder](4_Mini_project)
-- [Live app](https://fleet-maintenance-advisors.streamlit.app/)
+## Contents
+1. [Prompt templates](1_Prompt_templates)
+2. [Productivity samples](2_Productivity)
+3. [AI coding](3_AI_coding)
+4. [Mini-project: Vehicle Fleet Maintenance Advisor](4_Mini_project) ([live app](https://fleet-maintenance-advisors.streamlit.app/))
+5. [Reflection](5_Reflection)
