@@ -1,6 +1,7 @@
 # Generative AI Portfolio
 
 **Name:** Parijat Guha
+**Registration Number:** 44110566
 **Course:** T.I.M.E. Generative AI
 
 ## Skills learned
