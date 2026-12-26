@@ -22,7 +22,7 @@ import pandas as pd
 from fleet_logic import DISTANCE_LIMIT_KM, TIME_LIMIT_DAYS
 
 PROMPT_DIR = Path(__file__).parent / "prompts"
-DEFAULT_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_MODEL = "openai/gpt-oss-120b"
 WEEK_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
 NOTE_CHUNK = 20
 
