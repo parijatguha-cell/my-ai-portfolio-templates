@@ -53,7 +53,7 @@ needed rows/columns go into prompts; API errors, empty results and invalid AI ou
 
 ## 4. Model name used
 
-`llama-3.3-70b-versatile` on Groq (default in `ai_helpers.py`, temperature 0.2, JSON mode).
+`openai/gpt-oss-120b` on Groq (default in `ai_helpers.py`, temperature 0.2, JSON mode).
 Change it with the `GROQ_MODEL` setting or the sidebar box if Groq retires the model.
 
 ## 5. Test results (pass / fail)
