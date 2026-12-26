@@ -4,7 +4,7 @@ Streamlit app that tracks vehicle service history, flags vehicles due for mainte
 explanations, summarises cost trends and drafts a weekly maintenance schedule.
 Built for the T.I.M.E. Generative AI placement mini-project AI-39.
 
-**Live app:** `PASTE-YOUR-STREAMLIT-COMMUNITY-CLOUD-LINK-HERE`
+**Live app:** https://fleet-maintenance-advisors.streamlit.app/
 
 ## 1. Problem and dataset source
 
